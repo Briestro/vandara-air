@@ -1,0 +1,167 @@
+﻿.airports-page {
+  min-height: 100vh;
+  background-color: #FCF9F5;
+  font-family: 'Poppins', sans-serif;
+}
+
+.page-header {
+  background: linear-gradient(135deg, #2D2D2D 0%, #1a1a1a 100%);
+  padding: 3rem 0 2.5rem;
+  border-bottom: 3px solid #A0522B;
+}
+
+.page-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #FCF9F5;
+  margin-bottom: 0.25rem;
+}
+
+.page-subtitle {
+  color: #F4A460;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.search-wrapper {
+  max-width: 600px;
+}
+
+.search-box {
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #A0522B;
+  font-size: 1rem;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.8rem 1rem 0.8rem 2.8rem;
+  border: 1.5px solid #e0d8d0;
+  border-radius: 50px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  background: #fff;
+  color: #2D2D2D;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #A0522B;
+  box-shadow: 0 0 0 3px rgba(160, 82, 43, 0.12);
+}
+
+.airports-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.airport-card {
+  background: #fff;
+  border: 1.5px solid #e0d8d0;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.15s;
+}
+
+.airport-card:hover {
+  border-color: #A0522B;
+  box-shadow: 0 4px 16px rgba(160, 82, 43, 0.1);
+  transform: translateY(-2px);
+}
+
+.airport-code-badge {
+  background: #A0522B;
+  color: #FCF9F5;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  min-width: 58px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.airport-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.airport-name {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #2D2D2D;
+  margin: 0 0 0.25rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.airport-location {
+  font-size: 0.82rem;
+  color: #777;
+  margin: 0;
+}
+
+.airport-arrow {
+  color: #A0522B;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 0;
+  color: #999;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+  color: #ccc;
+}
+
+.alert-box {
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.alert-danger {
+  background: #fff5f5;
+  color: #c0392b;
+  border: 1px solid #f5c6cb;
+}
+
+.text-sienna {
+  color: #A0522B;
+}
+
+.spinner-border {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-width: 3px;
+}

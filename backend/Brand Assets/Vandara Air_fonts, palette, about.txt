@@ -1,0 +1,30 @@
+Vandara Air
+
+Figma Link: https://www.figma.com/design/zb4Q34s315kIQKOonr2Gth/Vandara-Air-Wireframe-and-Mockup?node-id=0-1&t=6PnMyyfN6LgJK4uC-1
+
+About the brand: 
+- Merged two words: 
+	1) Vander which means "to wander"; and 
+	2) Terra which means "earth"
+- Simple: visually neutral and neutral sounding
+
+Tagline: "Wander Farther with Vandara"
+=====
+Fonts: 
+- Montserrat
+- Poppins
+=====
+Color Palette: 
+
+Primary Brand Colors:
+Burnt Sienna (#A0522B)
+Oasis Blue (#4682B4)
+
+Secondary and Accent Colors:
+Sand (#F4A460)
+Ink Grey (#2D2D2D)
+Gold (#FFD700)
+
+Neutral & Background Tones:
+Off-White (#FCF9F5)
+Soft Cloud (#F2F2F2)

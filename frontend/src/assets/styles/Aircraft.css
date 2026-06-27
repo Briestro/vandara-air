@@ -1,0 +1,163 @@
+﻿.admin-page {
+    min-height: 100vh;
+    background: #FCF9F5;
+    color: #2D2D2D;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .admin-title {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2D2D2D;
+  }
+
+  .admin-subtitle {
+    margin-top: 0.5rem;
+    color: #666;
+  }
+
+  .btn-primary {
+    background: #A0522B;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+
+  .btn-primary:hover {
+    background: #8a4524;
+  }
+
+  .btn-action {
+    border: none;
+    padding: 0.45rem 0.85rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 0.5rem;
+  }
+
+  .btn-edit {
+    background: #4682B4;
+    color: white;
+  }
+
+  .btn-delete {
+    background: #A0522B;
+    color: white;
+  }
+
+  .btn-edit:hover {
+    opacity: 0.9;
+  }
+
+  .btn-delete:hover {
+    opacity: 0.9;
+  }
+
+  .admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  }
+
+  .admin-table thead {
+    background: #4682B4;
+    color: white;
+  }
+
+  .admin-table th,
+  .admin-table td {
+    padding: 1rem;
+    text-align: left;
+  }
+
+  .admin-table tbody tr {
+    border-bottom: 1px solid #F2F2F2;
+  }
+
+  .admin-table tbody tr:hover {
+    background: #FCF9F5;
+  }
+
+  .alert-box {
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+
+  .alert-success {
+    background: #e8f8ee;
+    color: #1d6b3d;
+  }
+
+  .alert-danger {
+    background: #fdeaea;
+    color: #b3261e;
+  }
+
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(45, 45, 45, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+  }
+
+  .modal-box {
+    background: white;
+    width: 500px;
+    max-width: 90%;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+
+  .modal-box h3 {
+    margin-top: 0;
+    color: #2D2D2D;
+  }
+
+  .modal-box input,
+  .modal-box select {
+    width: 100%;
+    padding: 0.85rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #F2F2F2;
+    box-sizing: border-box;
+  }
+
+  .modal-box input:focus,
+  .modal-box select:focus {
+    outline: none;
+    border-color: #4682B4;
+  }
+
+  .modal-box button {
+    margin-right: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .loading {
+    text-align: center;
+    padding: 2rem;
+  }

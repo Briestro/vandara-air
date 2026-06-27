@@ -1,0 +1,180 @@
+﻿/* =========================
+   IMPORT FONTS
+========================= */
+/* =========================
+   GLOBAL
+========================= */
+.booking-page {
+  background-color: #FCF9F5;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  color: #2D2D2D;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.brand-banner {
+  background: linear-gradient(
+    135deg,
+    #A0522B,
+    #e48c63
+  );
+  border-radius: 24px;
+  padding: 2rem;
+  color: white;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.brand-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  opacity: 0.9;
+}
+
+.price-badge {
+  background-color: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(8px);
+  border-radius: 18px;
+  padding: 1rem 1.5rem;
+  min-width: 140px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+.empty-state {
+  background-color: white;
+  border-radius: 24px;
+  padding: 3rem;
+  text-align: center;
+  border: 1px solid #eee;
+}
+
+.empty-state h4 {
+  font-family: 'Montserrat', sans-serif;
+  color: #A0522B;
+  font-weight: 700;
+}
+
+.empty-state p {
+  color: #777;
+}
+
+/* =========================
+   BOOKING CARD
+========================= */
+.booking-card {
+  background-color: white;
+  border-radius: 24px;
+  padding: 2rem;
+  border: 1px solid #eee;
+  transition: 0.3s ease;
+}
+
+.booking-card:hover {
+  transform: translateY(-3px);
+}
+
+.flight-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #2D2D2D;
+}
+
+.booking-date {
+  color: #777;
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.status-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.confirmed {
+  background-color: rgba(160, 82, 43, 0.15);
+  color: #A0522B;
+}
+
+.pending {
+  background-color: rgba(255, 215, 0, 0.2);
+  color: #A0522B;
+}
+
+.secondary {
+  background-color: rgba(45, 45, 45, 0.1);
+  color: #2D2D2D;
+}
+
+/* =========================
+   PRICE
+========================= */
+.total-price {
+  font-family: 'Montserrat', sans-serif;
+  color: #A0522B;
+  font-weight: 700;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.cancel-btn {
+  border: 2px solid #A0522B;
+  color: #A0522B;
+  background-color: transparent;
+  border-radius: 14px;
+  padding: 0.75rem 1.3rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.cancel-btn:hover {
+  background-color: #A0522B;
+  color: white;
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+
+  .brand-title {
+    font-size: 1.6rem;
+  }
+
+  .price-badge {
+    width: 100%;
+  }
+
+  .booking-card {
+    padding: 1.5rem;
+  }
+
+  .cancel-btn {
+    width: 100%;
+  }
+
+  .total-price {
+    margin-top: 1rem;
+  }
+}

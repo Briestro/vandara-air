@@ -1,0 +1,40 @@
+﻿.admin-page {
+  min-height: 100vh;
+  background: #FCF9F5;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.admin-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #2D2D2D;
+  margin: 0 0 0.25rem;
+}
+
+.admin-subtitle {
+  color: #6c6c6c;
+  margin: 0;
+}
+
+.info-card {
+  padding: 2rem;
+  border-radius: 24px;
+  background: white;
+  border: 1px solid rgba(45,45,45,0.08);
+  box-shadow: 0 18px 40px rgba(45,45,45,0.06);
+  color: #2d2d2d;
+}

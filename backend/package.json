@@ -1,0 +1,28 @@
+{
+  "name": "mcp-side-project-group2",
+  "version": "1.0.0",
+  "description": "- **Project Name**: Vandara Air\r - **Version**: 1.0\r - **Date**: May 02, 2026\r - **Author(s)**: \r   - Catindig, Jesiah A.\r   - Lumbera, Daimler Chrysler N.\r   - Roque, Bryan Kelly V.\r   - Rosell, Nathaniel B.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@ec2-54-147-90-61.compute-1.amazonaws.com:B610/mcp-side-project-group2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.2",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0"
+  }
+}
